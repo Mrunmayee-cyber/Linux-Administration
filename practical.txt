@@ -15,3 +15,15 @@ root@mrunmayee-Victus-by-HP-Gaming-Laptop-15-fa2xxx:/home/mrunmayee# getent pass
 cyber22:x:1008:1008::/home/cyber22:/bin/sh
 root@mrunmayee-Victus-by-HP-Gaming-Laptop-15-fa2xxx:/home/mrunmayee# ls -ld /home/cyber21
 drwxr-x--- 2 cyber21 cyber21 4096 Dec 18 20:14 /home/cyber21
+root@mrunmayee-Victus-by-HP-Gaming-Laptop-15-fa2xxx:/home/mrunmayee# sudo sudo groupadd blue_team21
+root@mrunmayee-Victus-by-HP-Gaming-Laptop-15-fa2xxx:/home/mrunmayee# sudo usermod -aG blue_team21 cyber21
+root@mrunmayee-Victus-by-HP-Gaming-Laptop-15-fa2xxx:/home/mrunmayee# sudo usermod -aG blue_team21 cyber22
+root@mrunmayee-Victus-by-HP-Gaming-Laptop-15-fa2xxx:/home/mrunmayee# getent group blue_team21
+blue_team21:x:1009:cyber21,cyber22
+root@mrunmayee-Victus-by-HP-Gaming-Laptop-15-fa2xxx:/home/mrunmayee# sudo groupmod -n defence_team21 blue_team21
+root@mrunmayee-Victus-by-HP-Gaming-Laptop-15-fa2xxx:/home/mrunmayee# getent group defence_team21
+defence_team21:x:1009:cyber21,cyber22
+root@mrunmayee-Victus-by-HP-Gaming-Laptop-15-fa2xxx:/home/mrunmayee# id cyber21
+uid=1007(cyber21) gid=1007(cyber21) groups=1007(cyber21),1009(defence_team21)
+root@mrunmayee-Victus-by-HP-Gaming-Laptop-15-fa2xxx:/home/mrunmayee# id cyber22
+uid=1008(cyber22) gid=1008(cyber22) groups=1008(cyber22),1009(defence_team21)
