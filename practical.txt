@@ -23,7 +23,19 @@ blue_team21:x:1009:cyber21,cyber22
 root@mrunmayee-Victus-by-HP-Gaming-Laptop-15-fa2xxx:/home/mrunmayee# sudo groupmod -n defence_team21 blue_team21
 root@mrunmayee-Victus-by-HP-Gaming-Laptop-15-fa2xxx:/home/mrunmayee# getent group defence_team21
 defence_team21:x:1009:cyber21,cyber22
-root@mrunmayee-Victus-by-HP-Gaming-Laptop-15-fa2xxx:/home/mrunmayee# id cyber21
+root@mrunmayee-Victus-by-HP-Gaming-Laptop-15-fa2xxx:/home/mrunmayee# id cyber21root@mrunmayee-Victus-by-HP-Gaming-Laptop-15-fa2xxx:/home/mrunmayee# id cyber21
+uid=1007(cyber21) gid=1007(cyber21) groups=1007(cyber21),1009(defence_team21)
+root@mrunmayee-Victus-by-HP-Gaming-Laptop-15-fa2xxx:/home/mrunmayee# getent passwd cyber21
+cyber21:x:1007:1007::/home/cyber21:/bin/sh
+root@mrunmayee-Victus-by-HP-Gaming-Laptop-15-fa2xxx:/home/mrunmayee# groups cyber21
+cyber21 : cyber21 defence_team21
+
 uid=1007(cyber21) gid=1007(cyber21) groups=1007(cyber21),1009(defence_team21)
 root@mrunmayee-Victus-by-HP-Gaming-Laptop-15-fa2xxx:/home/mrunmayee# id cyber22
 uid=1008(cyber22) gid=1008(cyber22) groups=1008(cyber22),1009(defence_team21)
+root@mrunmayee-Victus-by-HP-Gaming-Laptop-15-fa2xxx:/home/mrunmayee# sudo su cyber21
+$ whoami
+cyber21
+$ pwd
+/home/mrunmayee
+$ exit
