@@ -1,1 +1,17 @@
 
+root@mrunmayee-Victus-by-HP-Gaming-Laptop-15-fa2xxx:/home/mrunmayee# sudo useradd -m cyber21
+root@mrunmayee-Victus-by-HP-Gaming-Laptop-15-fa2xxx:/home/mrunmayee# sudo useradd -m cyber22
+root@mrunmayee-Victus-by-HP-Gaming-Laptop-15-fa2xxx:/home/mrunmayee# sudo passwd cyber21
+New password: 
+Retype new password: 
+passwd: password updated successfully
+root@mrunmayee-Victus-by-HP-Gaming-Laptop-15-fa2xxx:/home/mrunmayee# sudo passwd cyber22
+New password: 
+Retype new password: 
+passwd: password updated successfully
+root@mrunmayee-Victus-by-HP-Gaming-Laptop-15-fa2xxx:/home/mrunmayee# getent passwd cyber21
+cyber21:x:1007:1007::/home/cyber21:/bin/sh
+root@mrunmayee-Victus-by-HP-Gaming-Laptop-15-fa2xxx:/home/mrunmayee# getent passwd cyber22
+cyber22:x:1008:1008::/home/cyber22:/bin/sh
+root@mrunmayee-Victus-by-HP-Gaming-Laptop-15-fa2xxx:/home/mrunmayee# ls -ld /home/cyber21
+drwxr-x--- 2 cyber21 cyber21 4096 Dec 18 20:14 /home/cyber21
